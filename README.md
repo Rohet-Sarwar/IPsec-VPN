@@ -1,36 +1,21 @@
-#IPsec Site-to-Site VPN#
+## 🔐 IPsec Site-to-Site VPN Configuration
 
-Designed and implemented a secure Site-to-Site IPsec VPN between two remote networks using Cisco routers. The configuration establishes encrypted communication over a public network, ensuring data confidentiality, integrity, and authentication.
+Designed and implemented a secure Site-to-Site IPsec VPN between two remote networks using Cisco routers. Established encrypted communication over a public network to ensure confidentiality, integrity, and authentication.
 
-#This project includes:
+### Key Features
+- Configured ISAKMP (IKE Phase 1) policies
+- Implemented IPsec (IKE Phase 2) transform sets
+- Applied crypto maps to router interfaces
+- Defined interesting traffic using extended ACLs
+- Verified tunnel establishment and encrypted traffic flow
 
-ISAKMP (IKE Phase 1) policy configuration
-IPsec (IKE Phase 2) transform set creation
-Crypto map configuration and interface binding
-Interesting traffic definition using ACLs
-Tunnel verification and troubleshooting using Cisco IOS commands
+### Verification Status
+- ISAKMP Security Association: **ACTIVE (QM_IDLE)**
+- IPsec Security Association: **ACTIVE**
+- Encrypted traffic successfully transmitted between remote sites
 
-#The VPN tunnel was successfully established, with Security Associations in an ACTIVE state and encrypted traffic flowing securely between the two sites.
+### Technologies Used
+`Cisco IOS` `IPsec` `ISAKMP/IKE` `ESP-AES` `ESP-SHA-HMAC` `ACLs` `Crypto Maps`
 
-#Key Skills Demonstrated
-Site-to-Site VPN Deployment
-IPsec and ISAKMP Configuration
-Network Security Implementation
-ACL-Based Traffic Encryption
-Cisco Router Configuration
-VPN Verification and Troubleshooting
-Secure Enterprise Connectivity
-
-#Technologies Used
-Cisco IOS
-IPsec (ESP-AES, ESP-SHA-HMAC)
-ISAKMP / IKE
-Access Control Lists (ACLs)
-Crypto Maps
-
-#Verification Commands Used
-show crypto isakmp sa
-show crypto ipsec sa
-show crypto map
-
-#This project demonstrates hands-on expertise in deploying enterprise-grade secure WAN connectivity using industry-standard VPN technologies.
+### Skills Demonstrated
+`Site-to-Site VPN` `Network Security` `Cisco Configuration` `VPN Troubleshooting` `Secure WAN Connectivity`
